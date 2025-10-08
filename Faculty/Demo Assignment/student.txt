@@ -1,0 +1,7 @@
+1,S1,CS,3.5,Dhaka
+2,S2,CS,3.3,Dhaka
+1,S3,EEE,3.9,Chittagong
+4,S4,CS,3.89,Dhaka
+5,S5,CS,2.56,Khulna
+6,S6,CSE,2.56,Dhaka
+7,S7,CS,2.45,Dhaka

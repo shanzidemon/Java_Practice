@@ -1,0 +1,1 @@
+public class Boys extends Person{}
